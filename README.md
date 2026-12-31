@@ -74,7 +74,7 @@ Laid out in KiCad, then fabricated and assembled.
 A converter that always switches at one frequency puts its noise into sharp, tall peaks. Here the firmware varies the switching slightly, which spreads that energy out. No extra parts are needed.
 
 <div align="center">
-<img src="images/spectrum.png" width="620" alt="Calculated noise spectrum">
+<img src="images/spectrum.png" width="620" alt="Calculated noise spectrum, fixed switching against spread switching">
 <br><em>Calculated average noise. Grey: fixed switching. Red: spread switching.</em>
 </div>
 

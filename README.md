@@ -21,14 +21,14 @@ This project works on the noise from two sides:
 The power stage is a synchronous buck: two MOSFETs, one half-bridge driver, an inductor, and capacitors on both sides.
 
 <div align="center">
-<img src="images/schematic.png" width="900" alt="Power stage schematic">
+<img src="schematic.png" width="900" alt="Power stage schematic">
 <br><em>Power stage: 12 V in on the left, 5 V out on the right</em>
 </div>
 
 A second circuit reads the output current. A 50 mΩ shunt feeds an op-amp with a gain of 5, centred on 1.65 V, so it can read current in both directions.
 
 <div align="center">
-<img src="images/current-sense.png" width="560" alt="Current sensing schematic">
+<img src="current-sense.png" width="560" alt="Current sensing schematic">
 <br><em>Current sensing</em>
 </div>
 
@@ -46,12 +46,12 @@ The fast switching current flows in a small loop through the two MOSFETs and the
 I took the copper layout from KiCad into Ansys Q3D to see where the current crowds and how much inductance the loop has.
 
 <div align="center">
-<img src="images/hotloop.png" width="520" alt="Current density in the switching loop">
+<img src="hotloop.png" width="520" alt="Current density in the switching loop">
 <br><em>Current density in the switching loop at 150 kHz</em>
 </div>
 
 <div align="center">
-<img src="images/inductance.png" width="760" alt="Loop inductance against frequency">
+<img src="inductance.png" width="760" alt="Loop inductance against frequency">
 <br><em>Loop inductance falls from 20.1 nH at 150 kHz to 15.4 nH at 30 MHz</em>
 </div>
 
@@ -60,12 +60,12 @@ I took the copper layout from KiCad into Ansys Q3D to see where the current crow
 Laid out in KiCad, then fabricated and assembled.
 
 <div align="center">
-<img src="images/layout.png" width="460" alt="PCB layout in KiCad">
+<img src="layout.png" width="460" alt="PCB layout in KiCad">
 <br><em>Layout in KiCad</em>
 </div>
 
 <div align="center">
-<img src="images/board.png" width="900" alt="KiCad 3D view beside the assembled board">
+<img src="board.png" width="900" alt="KiCad 3D view beside the assembled board">
 <br><em>3D model (left) and the finished board (right)</em>
 </div>
 
@@ -74,7 +74,7 @@ Laid out in KiCad, then fabricated and assembled.
 A converter that always switches at one frequency puts its noise into sharp, tall peaks. Here the firmware varies the switching slightly, which spreads that energy out. No extra parts are needed.
 
 <div align="center">
-<img src="images/spectrum.png" width="620" alt="Calculated noise spectrum, fixed switching against spread switching">
+<img src="spectrum.png" width="620" alt="Calculated noise spectrum, fixed switching against spread switching">
 <br><em>Calculated average noise. Grey: fixed switching. Red: spread switching.</em>
 </div>
 
